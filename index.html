@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhruv Sanjiv Gaddam | Data Analytics Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+body{background:#0f172a;color:#fff}
+a{text-decoration:none;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 8%;background:#0f172a;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.logo{font-size:24px;font-weight:700;color:#38bdf8}.logo span{color:#fff}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul li a:hover{color:#38bdf8}
+.btn{background:#38bdf8;color:#0f172a;padding:11px 24px;border-radius:30px;font-weight:600;display:inline-block}
+.btn-outline{background:transparent;border:2px solid #38bdf8;color:#fff;margin-left:10px}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:70px 8%;flex-wrap:wrap;gap:30px}
+.hero-text{max-width:580px}
+.hero-text h3{color:#38bdf8}
+.hero-text h1{font-size:50px;line-height:1.15;margin:10px 0}
+.hero-text h1 span{color:#38bdf8}
+.hero-text p{color:#cbd5e1;line-height:1.7;margin:15px 0 25px}
+.hero-img img{width:320px;height:320px;object-fit:cover;border-radius:50%;border:6px solid #38bdf8}
+.badges{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.badges span{background:#1e293b;padding:8px 15px;border-radius:20px;font-size:13px}
+section{padding:60px 8%}
+.title{text-align:center;font-size:32px;margin-bottom:35px}.title span{color:#38bdf8}
+.about-box{display:flex;gap:40px;flex-wrap:wrap;align-items:center;background:#1e293b;padding:35px;border-radius:20px}
+.about-box img{width:260px;height:320px;object-fit:cover;border-radius:15px}
+.about-box p{color:#cbd5e1;line-height:1.8}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px;color:#e2e8f0}
+.info-grid b{color:#38bdf8}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+.skill{background:#1e293b;padding:25px;border-radius:15px;text-align:center}
+.skill h4{color:#38bdf8;margin-bottom:8px}
+.skill p{font-size:13px;color:#cbd5e1}
+.skill:hover{transform:translateY(-5px);background:#38bdf8;transition:.3s}.skill:hover h4,.skill:hover p{color:#0f172a}
+.edu-card{background:#1e293b;padding:30px;border-radius:20px;border-left:5px solid #38bdf8}
+.edu-card h3{color:#38bdf8}
+.edu-card p{color:#cbd5e1;margin-top:8px;line-height:1.7}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:#1e293b;padding:25px;border-radius:20px}
+.card h3{color:#38bdf8}
+.card p{color:#cbd5e1;font-size:14px;line-height:1.7;margin:10px 0}
+.tag{display:inline-block;background:#0f172a;padding:5px 12px;border-radius:20px;font-size:12px;margin:3px}
+.contact-box{text-align:center;background:#1e293b;padding:40px;border-radius:20px}
+.contact-box h3{margin-bottom:10px}
+.contact-box p{color:#cbd5e1}
+.contact-box input,.contact-box textarea{width:100%;max-width:500px;padding:12px;margin:8px 0;border-radius:10px;border:none;outline:none}
+.contact-box button{background:#38bdf8;padding:12px 30px;border:none;border-radius:30px;font-weight:700;cursor:pointer}
+footer{text-align:center;padding:20px;color:#94a3b8;background:#020617}
+.socials{margin-top:15px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.socials a{background:#0f172a;padding:10px 18px;border-radius:30px}
+@media(max-width:768px){.hero-text h1{font-size:36px}nav ul{display:none}.hero-img img{width:260px;height:260px}.info-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Dhruv<span>.</span></div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn">Hire Me</a>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+  <div class="hero-text">
+    <h3>Hello, I'm</h3>
+    <h1>Dhruv Sanjiv Gaddam<br><span>Data Analytics Intern</span></h1>
+    <p>Motivated B.Sc. Information Technology student interested in Data Analytics. I have basic knowledge of Microsoft Excel, data organization, and analytical thinking. Eager to learn new technologies and contribute to a professional work environment.</p>
+    <a href="#projects" class="btn">View My Work</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+    <div class="badges">
+      <span>📍 Mumbai, Maharashtra</span>
+      <span>🎓 B.Sc. IT Student</span>
+      <span>📊 Data Analytics</span>
+    </div>
+  </div>
+  <div class="hero-img">
+    <!-- Change photo.jpg to your photo name -->
+    <img src="photo.jpg" alt="Dhruv Sanjiv Gaddam">
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="title">About <span>Me</span></h2>
+  <div class="about-box">
+    <img src="photo.jpg" alt="Dhruv">
+    <div style="flex:1;min-width:280px">
+      <h3>Professional Summary</h3>
+      <p>To begin my career in the field of Data Analytics, gain practical industry experience, and continuously improve my technical and professional skills while contributing to organizational growth.</p>
+      <div class="info-grid">
+        <div><b>Name:</b> Dhruv Sanjiv Gaddam</div>
+        <div><b>Qualification:</b> B.Sc. IT Student</div>
+        <div><b>Position:</b> Data Analytics Intern / Fresher</div>
+        <div><b>Location:</b> Mumbai, Maharashtra</div>
+        <div><b>Phone:</b> 9867038668</div>
+        <div><b>Email:</b> gaddamdhruv9@gmail.com</div>
+      </div>
+      <a href="#" class="btn" style="margin-top:20px">Download Resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="title">My <span>Skills</span></h2>
+  <h3 style="text-align:center;margin-bottom:20px;color:#38bdf8">Technical Skills</h3>
+  <div class="skills-grid">
+    <div class="skill"><h4>Microsoft Excel</h4><p>Basic - Formulas, Functions</p></div>
+    <div class="skill"><h4>Data Entry</h4><p>Data Entry & Data Organization</p></div>
+    <div class="skill"><h4>Data Analysis</h4><p>Basic Data Analysis</p></div>
+    <div class="skill"><h4>Sorting & Filtering</h4><p>Clean & Organize Data</p></div>
+    <div class="skill"><h4>Data Handling</h4><p>Handling Large Data</p></div>
+    <div class="skill"><h4>Analytical Thinking</h4><p>Problem Solving Mindset</p></div>
+  </div>
+  <h3 style="text-align:center;margin:35px 0 20px;color:#38bdf8">Soft Skills</h3>
+  <div class="skills-grid">
+    <div class="skill"><h4>Communication</h4><p>Clear Communication Skills</p></div>
+    <div class="skill"><h4>Problem-Solving</h4><p>Find Simple Solutions</p></div>
+    <div class="skill"><h4>Teamwork</h4><p>Teamwork & Collaboration</p></div>
+    <div class="skill"><h4>Time Management</h4><p>Work On Time</p></div>
+    <div class="skill"><h4>Adaptability</h4><p>Quick Learning</p></div>
+    <div class="skill"><h4>Attention to Detail</h4><p>Positive Attitude</p></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="title">My <span>Education</span></h2>
+  <div class="edu-card">
+    <h3>Bachelor of Science in Information Technology (B.Sc. IT)</h3>
+    <p><b>Status:</b> Currently Pursuing</p>
+    <p>Learning fundamentals of IT, Data, Excel, and Analytical Thinking. Focused on building a career in Data Analytics.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="title">My <span>Projects</span></h2>
+  <div class="projects-grid">
+    <div class="card">
+      <h3>📊 Sales Data Dashboard in Excel</h3>
+      <p>Created a sales dashboard using Excel - used Sorting, Filtering, Formulas, Pivot Tables and Charts to show monthly sales, top products and trends in a clean way.</p>
+      <span class="tag">Excel</span><span class="tag">Data Analysis</span><span class="tag">Dashboard</span>
+    </div>
+    <div class="card">
+      <h3>🧹 Data Cleaning & Organization Project</h3>
+      <p>Collected messy data, removed duplicates, fixed errors, organized it with proper formatting and formulas for easy analysis and reporting.</p>
+      <span class="tag">Data Cleaning</span><span class="tag">Excel</span><span class="tag">Data Handling</span>
+    </div>
+    <div class="card">
+      <h3>📈 Student Marks Analysis Report</h3>
+      <p>Analyzed student marks data using Excel formulas and charts. Found average, highest, lowest scores and created a simple report for better understanding.</p>
+      <span class="tag">Excel</span><span class="tag">Formulas</span><span class="tag">Report</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="title">Contact <span>Me</span></h2>
+  <div class="contact-box">
+    <h3>Let's Work Together!</h3>
+    <p>📍 Mumbai, Maharashtra | 📞 9867038668 | ✉️ gaddamdhruv9@gmail.com</p>
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <textarea rows="4" placeholder="Your Message"></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="socials">
+      <a href="https://instagram.com/dhruuvv05_">Instagram</a>
+      <a href="mailto:gaddamdhruv9@gmail.com">Email Me</a>
+      <a href="tel:9867038668">Call Me</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Dhruv Sanjiv Gaddam. All Rights Reserved.</p>
+  <p style="font-size:12px;margin-top:5px">I hereby declare that the information provided above is true and correct to the best of my knowledge.</p>
+</footer>
+
+</body>
+</html>
